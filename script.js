@@ -11,14 +11,19 @@ const submit = document.getElementById("submit");
 submit.addEventListener('click', function(e){
     e.preventDefault()
     const gender = document.querySelector("input[name='gender']:checked");
-   
-    console.log(gender.value);
+    if(!gender.value, !name.value, !age.value, !phone.value, !email.value, !person.value){
+        console.log('emgty');
+        
+    } else{
+   console.log(gender.value);
     console.log(name.value);
     console.log(age.value);
     console.log(phone.value);
     console.log(email.value);
     console.log(person.value);
     
+    }
+ 
     
 
 
